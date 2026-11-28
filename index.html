@@ -7,7 +7,8 @@
 <meta name="description" content="Dr. Sanjay Singh, Assistant Professor of Chemistry at PDEU, Gandhinagar. Photocatalysis, electrocatalysis, strain-release chemistry and 3d metal catalysis.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#05060d; --ink:#e9ecf5; --dim:#8d93ab; --line:rgba(255,255,255,.09);
@@ -26,19 +27,15 @@
       background:linear-gradient(180deg,rgba(5,6,13,.92),rgba(5,6,13,0))}
   nav a{color:var(--dim);text-decoration:none;margin-left:26px;transition:color .2s}
   nav a:hover,nav a[aria-current=true]{color:var(--ink)}
-  .mark{display:inline-flex;align-items:center;gap:10px}
-  .mark .logo{width:36px;height:36px;flex:none;overflow:visible}
-  .mark .lg-hex{transform-box:fill-box;transform-origin:center;animation:lgspin 16s linear infinite}
-  .mark .lg-core{transform-box:fill-box;transform-origin:center;animation:lgpulse 2.8s ease-in-out infinite}
-  .mark:hover .lg-hex{animation-duration:3s}
-  .mark .mtxt{background:linear-gradient(100deg,#e9ecf5 0 42%,#7ff0ff 48%,#c3a6ff 52%,#e9ecf5 58% 100%);background-size:280% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:lgshine 7s ease-in-out infinite}
-  .mark .mtxt span{-webkit-text-fill-color:var(--cyan)}
-  @keyframes lgspin{to{transform:rotate(360deg)}}
-  @keyframes lgpulse{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}
-  @keyframes lgshine{0%,55%{background-position:100% 0}85%,100%{background-position:0 0}}
-  @media (prefers-reduced-motion:reduce){.mark .lg-hex,.mark .lg-core,.mark .mtxt{animation:none}}
-  nav .mark{color:var(--ink);margin:0}
-  nav .mark span{color:var(--cyan)}
+  .mark{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+  .mark .lg-tile{width:40px;height:40px;flex:none;border-radius:10px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 18px -6px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+  .mark .logo{width:22px;height:34px;display:block}
+  .mark .mtxt{display:flex;flex-direction:column;gap:2px;font-family:Fraunces,Georgia,serif;text-transform:none;letter-spacing:0;line-height:1}
+  .mark .mtxt b{font-weight:500;font-size:19px;color:#e9ecf5}
+  .mark .mtxt i{font-weight:300;font-size:15px;background:linear-gradient(90deg,#3fd0e6,#a78bff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:2px}
+  .mark:hover .lg-tile{box-shadow:0 6px 22px -4px rgba(93,227,255,.45),0 0 0 1px rgba(255,255,255,.15)}
+  @media (prefers-reduced-motion:reduce){.mark .lg-run{display:none}}
+  nav .mark{margin:0}
   .eyebrow{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:22px}
   h1{font:300 clamp(44px,7vw,92px)/1.02 Fraunces,serif;letter-spacing:-.02em}
   h1 em{font-style:italic;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -414,8 +411,6 @@
   /* footer */
   footer.ft{position:relative;z-index:2;background:#04050b;border-top:1px solid rgba(255,255,255,.06);padding:34px 0}
   footer.ft .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;justify-content:space-between;align-items:center}
-  footer.ft .mark{font:500 13px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#fff;text-decoration:none}
-  footer.ft .mark span{color:var(--cyan)}
   footer.ft .fl{display:flex;flex-wrap:wrap;gap:22px}
   footer.ft .fl a{color:#c6cbe0;text-decoration:none;font:500 14px/1 Inter,sans-serif}
   footer.ft .fl a:hover{color:#fff}
@@ -473,7 +468,7 @@
 <div class="veil"></div>
 
 <nav aria-label="Main">
-  <a class="mark" href="#top"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lgg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5de3ff"/><stop offset="1" stop-color="#9b6bff"/></linearGradient></defs><g class="lg-hex"><path d="M20 9.5l9.1 5.25v10.5L20 30.5l-9.1-5.25v-10.5Z" fill="none" stroke="url(#lgg1)" stroke-width="1.9" stroke-linejoin="round"/><circle class="lg-core" cx="20" cy="20" r="4.2" fill="none" stroke="#7ff0ff" stroke-width="1.3"/></g><g transform="rotate(-28 20 20)"><ellipse cx="20" cy="20" rx="18" ry="6.5" fill="none" stroke="rgba(195,166,255,.5)" stroke-width="1"/><circle r="2.3" fill="#ffb35c" style="filter:drop-shadow(0 0 3px #ffb35c)"><animateMotion dur="2.8s" repeatCount="indefinite" path="M2 20a18 6.5 0 1 0 36 0a18 6.5 0 1 0-36 0"/></circle></g></svg><span class="mtxt">Singh<span>·</span>Catalysis<span>·</span>Group</span></a>
+  <a class="mark" href="#top" aria-label="Singh Catalysis Group, home"><span class="lg-tile"><svg class="logo" viewBox="50 26 100 152" aria-hidden="true"><path d="M118 38.8L136 70L118 101.2M82 101.2L64 132.4L82 163.6" fill="none" stroke="#cdd3e4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path id="sp1" d="M118 38.8H82L64 70L82 101.2H118L136 132.4L118 163.6H82" fill="none" stroke="#1b2a5c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><circle cx="118" cy="38.8" r="11" fill="#f5a623"/><circle cx="82" cy="163.6" r="11" fill="#1f9bb0"/><circle class="lg-run" r="6.5" fill="#ffd27a"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#sp1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="3.4s" repeatCount="indefinite"/></circle></svg></span><span class="mtxt"><b>Singh</b><i>Catalysis Group</i></span></a>
   <div class="links">
     <a href="#top">Home</a><a href="#pi">PI</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#contact">Contact</a>
   </div>
@@ -733,7 +728,7 @@
 </main>
 <footer class="ft">
   <div class="wrap">
-    <a class="mark" href="#top"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lgg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5de3ff"/><stop offset="1" stop-color="#9b6bff"/></linearGradient></defs><g class="lg-hex"><path d="M20 9.5l9.1 5.25v10.5L20 30.5l-9.1-5.25v-10.5Z" fill="none" stroke="url(#lgg2)" stroke-width="1.9" stroke-linejoin="round"/><circle class="lg-core" cx="20" cy="20" r="4.2" fill="none" stroke="#7ff0ff" stroke-width="1.3"/></g><g transform="rotate(-28 20 20)"><ellipse cx="20" cy="20" rx="18" ry="6.5" fill="none" stroke="rgba(195,166,255,.5)" stroke-width="1"/><circle r="2.3" fill="#ffb35c" style="filter:drop-shadow(0 0 3px #ffb35c)"><animateMotion dur="2.8s" repeatCount="indefinite" path="M2 20a18 6.5 0 1 0 36 0a18 6.5 0 1 0-36 0"/></circle></g></svg><span class="mtxt">Singh<span>·</span>Catalysis<span>·</span>Group</span></a>
+    <a class="mark" href="#top" aria-label="Singh Catalysis Group, home"><span class="lg-tile"><svg class="logo" viewBox="50 26 100 152" aria-hidden="true"><path d="M118 38.8L136 70L118 101.2M82 101.2L64 132.4L82 163.6" fill="none" stroke="#cdd3e4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path id="sp2" d="M118 38.8H82L64 70L82 101.2H118L136 132.4L118 163.6H82" fill="none" stroke="#1b2a5c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><circle cx="118" cy="38.8" r="11" fill="#f5a623"/><circle cx="82" cy="163.6" r="11" fill="#1f9bb0"/><circle class="lg-run" r="6.5" fill="#ffd27a"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#sp2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="3.4s" repeatCount="indefinite"/></circle></svg></span><span class="mtxt"><b>Singh</b><i>Catalysis Group</i></span></a>
     <div class="fl" role="navigation" aria-label="Footer"><a href="#top">Home</a><a href="#pi">PI</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#contact">Contact</a></div>
     <small>© <span id="yr"></span> Dr. Sanjay Singh · Department of Chemistry, PDEU</small>
   </div>
