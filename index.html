@@ -132,9 +132,9 @@
   .hpart{position:relative;min-height:100vh;scroll-margin-top:0}
   .hero2{display:flex;align-items:center;overflow:hidden;background:#05060d}
   .slides{position:absolute;inset:0}
-  .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transform:scale(1.08);transition:opacity 1.4s ease,transform 8s ease}
+  .slide{position:absolute;inset:0;background-size:cover;background-position:center;filter:contrast(1.1) saturate(1.18) brightness(1.06);opacity:0;transform:scale(1.08);transition:opacity 1.4s ease,transform 8s ease}
   .slide.on{opacity:1;transform:scale(1)}
-  .h-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,13,.92) 0%,rgba(5,6,13,.62) 45%,rgba(5,6,13,.25) 100%),linear-gradient(0deg,rgba(5,6,13,.85),rgba(5,6,13,0) 40%),radial-gradient(ellipse at 80% 20%,rgba(155,107,255,.18),transparent 60%)}
+  .h-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,13,.9) 0%,rgba(5,6,13,.55) 42%,rgba(5,6,13,.1) 100%),linear-gradient(0deg,rgba(5,6,13,.85),rgba(5,6,13,0) 40%),radial-gradient(ellipse at 80% 20%,rgba(155,107,255,.18),transparent 60%)}
   .h-in{position:relative;z-index:2;padding:0 8vw;max-width:900px}
   .h-in h1{margin-top:4px}
   .h-sub{font-size:clamp(16px,1.5vw,19px);color:#d3d7e6;margin:18px 0 30px;max-width:560px}
@@ -167,7 +167,7 @@
   .rp-a i{font-style:italic}.rp-a b{color:#fff}
   .cp{margin:0;overflow:hidden}
   .cp-img{aspect-ratio:4/3;overflow:hidden;background:#0b0d1c}
-  .cp-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s ease}
+  .cp-img img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.08) saturate(1.15) brightness(1.04);transition:transform .8s ease}
   .cp:hover img{transform:scale(1.05)}
   .cp figcaption{padding:16px 18px 18px;text-align:center}
   .cp figcaption b{display:block;font:600 15.5px/1.35 Inter,sans-serif;color:#fff}
@@ -414,7 +414,7 @@
 <main>
   <section id="top">
     <div class="hpart hero2" id="h-hero">
-      <div class="slides" aria-hidden="true"><div class="slide on" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/8/82/PDPU_campus_4.png')" data-cap="Aerial view of Block C and the auditorium complex" data-src="https://commons.wikimedia.org/wiki/File:PDPU_campus_4.png"></div><div class="slide" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/PDPU_campus_3.jpg/1920px-PDPU_campus_3.jpg')" data-cap="Main entrance" data-src="https://commons.wikimedia.org/wiki/File:PDPU_campus_3.jpg"></div><div class="slide" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/PDPU_campus_2.jpg/1920px-PDPU_campus_2.jpg')" data-cap="Block D from the lawn" data-src="https://commons.wikimedia.org/wiki/File:PDPU_campus_2.jpg"></div></div>
+      <div class="slides" aria-hidden="true"><div class="slide on" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/8/82/PDPU_campus_4.png')" data-cap="Aerial view of Block C and the auditorium complex" data-src="https://commons.wikimedia.org/wiki/File:PDPU_campus_4.png"></div><div class="slide" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/a/a6/PDPU_campus_3.jpg')" data-cap="Main entrance" data-src="https://commons.wikimedia.org/wiki/File:PDPU_campus_3.jpg"></div><div class="slide" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/d/d8/PDPU_campus_2.jpg')" data-cap="Block D from the lawn" data-src="https://commons.wikimedia.org/wiki/File:PDPU_campus_2.jpg"></div></div>
       <div class="h-shade"></div>
       <div class="h-in">
         <div class="eyebrow">Assistant Professor of Chemistry</div>
@@ -436,7 +436,7 @@
     <div class="hpart band alt" id="h-campus">
       <div class="wrap">
         <header class="sh center reveal"><div class="crumb">Gandhinagar, Gujarat</div><h2>PDEU <span>Campus</span></h2></header>
-        <div class="cp-grid"><figure class="cp panel reveal"><div class="cp-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/PDPU_campus_2.jpg/960px-PDPU_campus_2.jpg" alt="PDEU campus: Block D from the lawn" loading="lazy"></div><figcaption><b>Block D from the lawn</b><span>PDEU, Gandhinagar</span></figcaption></figure><figure class="cp panel reveal"><div class="cp-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/PDPU_Campus_1.jpg/960px-PDPU_Campus_1.jpg" alt="PDEU campus: Campus lawns" loading="lazy"></div><figcaption><b>Campus lawns</b><span>PDEU, Gandhinagar</span></figcaption></figure><figure class="cp panel reveal"><div class="cp-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/PDPU_campus_3.jpg/960px-PDPU_campus_3.jpg" alt="PDEU campus: Main entrance" loading="lazy"></div><figcaption><b>Main entrance</b><span>PDEU, Gandhinagar</span></figcaption></figure></div>
+        <div class="cp-grid"><figure class="cp panel reveal"><div class="cp-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/PDPU_campus_2.jpg/1280px-PDPU_campus_2.jpg" alt="PDEU campus: Block D from the lawn" loading="lazy"></div><figcaption><b>Block D from the lawn</b><span>PDEU, Gandhinagar</span></figcaption></figure><figure class="cp panel reveal"><div class="cp-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/PDPU_Campus_1.jpg/1280px-PDPU_Campus_1.jpg" alt="PDEU campus: Campus lawns" loading="lazy"></div><figcaption><b>Campus lawns</b><span>PDEU, Gandhinagar</span></figcaption></figure><figure class="cp panel reveal"><div class="cp-img"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/PDPU_campus_3.jpg/1280px-PDPU_campus_3.jpg" alt="PDEU campus: Main entrance" loading="lazy"></div><figcaption><b>Main entrance</b><span>PDEU, Gandhinagar</span></figcaption></figure></div>
         <p class="cp-credit reveal">Photographs: Rajeevsingh007 via <a href="https://commons.wikimedia.org/wiki/Category:Pandit_Deendayal_Energy_University" target="_blank" rel="noopener">Wikimedia Commons</a>, licensed <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
         <div class="center-btn reveal"><a class="btn ghost" href="#pi">Meet the PI <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
@@ -464,17 +464,10 @@
         <div>
           <article class="panel pi-body reveal">
             <p class="lead">Building complex molecules with <em>light, electricity and catalysis.</em></p>
-            <p>Dr. Sanjay Singh is an Assistant Professor of Chemistry at Pandit Deendayal Energy University (PDEU), Gandhinagar, India. His group develops catalytic methods for the sustainable synthesis of complex, drug-relevant molecules.</p>
-            <p>He received his Ph.D. in Organic Chemistry from IIT Delhi with Prof. Ravi P. Singh and was a postdoctoral researcher with Prof. Sungwoo Hong at IBS CCHF, KAIST, South Korea. His work has appeared in <i>Science Advances</i>, <i>Nature Communications</i> and other leading journals.</p>
+            <p>Dr. Sanjay Singh is an Assistant Professor of Chemistry at Pandit Deendayal Energy University (PDEU), Gandhinagar, India. Originally from Ramban district, Jammu and Kashmir, his research focuses on developing sustainable catalytic strategies for the synthesis of complex, biologically relevant molecules.</p>
+            <p>He received his Ph.D. in Organic Chemistry from IIT Delhi under the supervision of Prof. Ravi P. Singh, focusing on asymmetric organocatalysis and stereoselective carbon–carbon bond formation. He subsequently pursued postdoctoral research with Prof. Sungwoo Hong at IBS CCHF, KAIST, South Korea, where his research encompassed visible-light-mediated organic synthesis, photocatalyst-free photochemical transformations, strain-release chemistry, energy-transfer catalysis, and the development of novel hydrogen-atom-transfer (HAT) catalysts.</p>
             <div class="pi-int"><span class="tagc">Photocatalysis</span><span class="tagc">Electrocatalysis</span><span class="tagc">Strain release</span><span class="tagc">Organocatalysis</span><span class="tagc">3d metal catalysis</span></div>
           </article>
-          <ul class="panel facts2 reveal" style="margin-top:22px">
-          <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M3 10 12 5l9 5-9 5-9-5Z"/><path d="M7 12v4c3 2 7 2 10 0v-4"/></svg></span><div><small>Current position</small><strong>Assistant Professor, Chemistry</strong></div></li>
-          <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6"/></svg></span><div><small>Institution</small><strong>Pandit Deendayal Energy University, Gandhinagar</strong></div></li>
-          <li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg></span><div><small>Ph.D.</small><strong>Organic Chemistry, IIT Delhi</strong></div></li>
-          <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 3v6M8 3h8M9 9l-5 9a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-5-9"/></svg></span><div><small>Postdoctoral research</small><strong>IBS CCHF, KAIST, South Korea</strong></div></li>
-          <li><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9v7M9 7v.1M12 16V8h2a4 4 0 0 1 0 8h-2"/></svg></span><div><small>ORCID</small><strong><a href="https://orcid.org/0000-0003-1244-5675" target="_blank" rel="noopener">0000-0003-1244-5675</a></strong></div></li>
-        </ul>
         </div>
       </div>
 
