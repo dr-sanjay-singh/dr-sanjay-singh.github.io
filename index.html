@@ -109,7 +109,7 @@
   /* PI page */
   .pi-grid{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:start}
   .pi-card{padding:22px}
-  .pi-photo{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/5;background:#0b0d1c}
+  .pi-photo{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1/1;background:#0b0d1c}
   .pi-photo::after{content:"";position:absolute;inset:0;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
   .pi-photo img{width:100%;height:100%;object-fit:cover;display:block}
   .pi-ring{padding:6px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);box-shadow:0 24px 50px -18px rgba(0,0,0,.7)}
@@ -122,7 +122,7 @@
   .pi-body{padding:34px 38px}
   .pi-body .lead{font:300 clamp(22px,2.2vw,28px)/1.4 Fraunces,serif;color:var(--ink)}
   .pi-body .lead em{font-style:italic;background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .pi-body p{font-size:16.5px;line-height:1.8;color:#d3d7e6;margin-top:16px}
+  .pi-body p{font-size:16.5px;line-height:1.8;color:#d3d7e6;margin-top:16px;text-align:justify;text-justify:inter-word}
   .pi-body > p:first-child{margin-top:0}
   .pi-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:22px}
   .pi-list{padding:26px 28px;list-style:none}
@@ -516,7 +516,7 @@
       </header>
       <div class="pi-grid">
         <aside class="panel pi-card reveal">
-          <div class="pi-ring"><div class="pi-photo"><img src="pi.jpg?v=6" alt="Portrait of Dr. Sanjay Singh" width="1200" height="1500"></div></div>
+          <div class="pi-ring"><div class="pi-photo"><img src="pi.jpg?v=7" alt="Portrait of Dr. Sanjay Singh" width="1200" height="1200"></div></div>
           <h3>Dr. Sanjay Singh</h3>
           <p class="role">Assistant Professor<br>Department of Chemistry<br>Pandit Deendayal Energy University, Gandhinagar</p>
           <div class="pi-links">
