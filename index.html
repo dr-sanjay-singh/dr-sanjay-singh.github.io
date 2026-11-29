@@ -233,6 +233,13 @@
 
   /* ===== simple catalysis flow ===== */
   .flow3{padding:44px 30px 40px}
+  .mission{position:relative;overflow:hidden;padding:34px 38px;margin-bottom:26px;border-color:rgba(155,107,255,.28);background:linear-gradient(135deg,rgba(93,227,255,.07),rgba(155,107,255,.09) 60%,rgba(255,179,92,.05))}
+  .mission::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--cyan),var(--violet),#ffb35c)}
+  .ms-lbl{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:14px}
+  .ms-quote{font:300 clamp(24px,2.6vw,34px)/1.3 Fraunces,serif;color:var(--ink);max-width:900px}
+  .ms-quote em{font-style:italic;background:linear-gradient(90deg,var(--cyan),#c3a6ff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:3px}
+  .ms-body{margin-top:16px;font-size:16.5px;line-height:1.8;color:#d3d7e6;max-width:900px;text-align:justify}
+  @media (max-width:760px){.mission{padding:26px 22px}.ms-body{text-align:left}}
   .flow3-in{display:flex;align-items:flex-start;justify-content:space-between}
   .fs{display:flex;flex-direction:column;align-items:center;gap:16px;flex:none;width:130px}
   .fs-c{width:118px;height:118px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--a),var(--b) 72%);border:1.5px solid color-mix(in srgb,var(--g) 55%,transparent);box-shadow:0 12px 30px rgba(0,0,0,.4),0 0 22px color-mix(in srgb,var(--g) 18%,transparent);overflow:hidden;transition:transform .3s,box-shadow .3s}
@@ -566,6 +573,12 @@
         <h2>Research <span>Areas</span></h2><span class="bar"></span>
         <p>Developing catalytic methods for the sustainable synthesis of complex, drug-relevant molecules.</p>
       </header>
+
+      <div class="panel mission reveal">
+        <div class="ms-lbl">Research mission</div>
+        <p class="ms-quote">We set out to invent <em>beautifully boring</em> reactions: the ones every chemist reaches for without a second thought.</p>
+        <p class="ms-body">The most powerful reactions in chemistry are the ones that simply work. They are easy to set up, reliable on the first attempt, tolerant of real and complex molecules, and ready to scale. Our lab is driven to turn bold catalytic ideas, powered by light, electricity and earth-abundant metals, into dependable everyday tools for research laboratories and industry, so that building the molecules behind tomorrow’s medicines and materials becomes routine.</p>
+      </div>
 
 <div class="panel flow3 reveal" aria-label="From simple building blocks, through catalysis, to new chemical space">
         <div class="flow3-in"><div class="fs" style="--a:#1b2a5c;--b:#0b1030;--g:#8fb3ff"><div class="fs-c" title="Building blocks"><svg viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#8fb3ff" stroke-width="2.4" stroke-linejoin="round">
