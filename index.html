@@ -171,6 +171,8 @@
   .rp:hover{transform:translateY(-4px);border-color:rgba(93,227,255,.35)}
   .rp-art{height:170px;background:radial-gradient(ellipse at 50% 40%,rgba(79,125,255,.16),rgba(11,13,28,.2) 70%);border-bottom:1px solid var(--line);padding:10px}
   .rp-art svg{max-width:280px;height:100%}
+  .rp-art.has-img{background:#fff;padding:12px;display:flex;align-items:center;justify-content:center}
+  .rp-art img{max-width:100%;max-height:100%;object-fit:contain;display:block}
   .rp-b{padding:20px 22px 24px}
   .rp-b h3{font:600 15.5px/1.45 Inter,sans-serif;color:#fff;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .rp-a{font-size:13.5px;line-height:1.55;color:#c6cbe0;margin-top:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
@@ -374,6 +376,13 @@
   .plist2{display:grid;gap:14px}
   .pi{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:20px;align-items:start;padding:24px 26px;transition:border-color .25s,transform .25s}
   .pi:hover{border-color:rgba(93,227,255,.35);transform:translateY(-2px)}
+  .pi.has-toc{grid-template-columns:56px 300px minmax(0,1fr) auto}
+  .pi .toc{display:flex;align-items:center;justify-content:center;width:300px;height:170px;padding:8px;border-radius:10px;background:#fff;border:1px solid rgba(255,255,255,.12);cursor:zoom-in;overflow:hidden}
+  .pi .toc img{max-width:100%;max-height:100%;object-fit:contain;display:block;transition:transform .3s}
+  .pi .toc:hover img{transform:scale(1.04)}
+  .lb{position:fixed;inset:0;z-index:60;background:rgba(3,4,10,.88);display:flex;align-items:center;justify-content:center;padding:4vw;cursor:zoom-out}
+  .lb[hidden]{display:none}
+  .lb img{max-width:min(1100px,92vw);max-height:86vh;background:#fff;border-radius:12px;padding:14px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
   .pi .no{font:800 30px/1 Inter,sans-serif;color:rgba(93,227,255,.55);letter-spacing:-.03em}
   .pi .no.p{font-size:22px;color:rgba(255,179,92,.7)}
   .pi .top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
@@ -441,6 +450,8 @@
     .rtabs{top:72px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
     .rtabs a{flex:none}
     .pi{grid-template-columns:minmax(0,1fr);gap:10px;padding:20px}
+    .pi.has-toc{grid-template-columns:minmax(0,1fr)}
+    .pi .toc{width:100%;height:auto;max-height:230px}
     .vp2{justify-self:start}
     .soon{grid-template-columns:minmax(0,1fr);padding:28px 24px}
     .num{font-size:84px}
@@ -495,7 +506,7 @@
     <div class="hpart band" id="h-pubs">
       <div class="wrap">
         <header class="sh center reveal"><div class="crumb">Latest work</div><h2>Recent <span>Publications</span></h2></header>
-        <div class="rp-grid"><a class="rp panel reveal" href="https://doi.org/10.1126/sciadv.aeh7873" target="_blank" rel="noopener"><div class="rp-art art"><svg viewBox="0 0 300 160"><circle class="f2" cx="70" cy="62" r="22"/><g class="s2"><path d="M70 26v-12M70 110v-12M34 62H22M118 62h-12M45 37l-8-8M95 87l8 8M45 87l-8 8M95 37l8-8"/></g><path class="s1 glow" d="M104 96c10-10 18 8 28-2s18 8 28-2 18 8 28-2"/><g class="f1 glow"><path d="M236 70l26 15v30l-26 15-26-15V85Z"/></g><circle cx="236" cy="100" r="12" class="s1"/></svg></div><div class="rp-b"><h3>[9] Visible-light-mediated stereoselective construction of oxa-spiro bicyclohexanes via strain-release [2π + 2σ] cycloaddition</h3><p class="rp-a"><span class="me">Singh, S.</span>; Kim, C.; Lee, D.; Kim, D.; Hong, S.* <i>Sci. Adv.</i> <b>2026</b>, <i>12</i>, eaeh7873.</p></div></a><a class="rp panel reveal" href="https://doi.org/10.1002/chem.202503316" target="_blank" rel="noopener"><div class="rp-art art"><svg viewBox="0 0 300 160"><path class="s3" d="M150 10v140"/><g class="glow"><circle class="f1" cx="95" cy="80" r="9"/><path class="s1" d="M95 80 58 54M95 80 66 116"/><path d="M95 80l40-16v-6Z" fill="#5de3ff"/></g><g class="glow"><circle class="f2" cx="205" cy="80" r="9"/><path class="s2" d="M205 80l37-26M205 80l29 36"/><path d="M205 80l-40-16v-6Z" fill="#9b6bff"/></g><circle cx="58" cy="54" r="5" fill="#ffb35c"/><circle cx="242" cy="54" r="5" fill="#ffb35c"/></svg></div><div class="rp-b"><h3>[8] Catalytic Asymmetric Functionalization of 4-Methylcoumarins: A Vinylogous Nucleophile Perspective</h3><p class="rp-a"><span class="me">Singh, S.</span>; Singh, A.; Singh, R. P.* <i>Chem. Eur. J.</i> <b>2026</b>, <i>32</i>, e03316.</p></div></a><a class="rp panel reveal" href="https://doi.org/10.1039/D5GC00278H" target="_blank" rel="noopener"><div class="rp-art art"><svg viewBox="0 0 300 160"><g class="glow"><path class="f1" d="M150 40l30 17v35l-30 17-30-17V57Z"/><circle cx="150" cy="75" r="13" class="s1"/></g><g class="s2"><path d="M96 52a62 62 0 0 1 40-28"/><path d="M204 98a62 62 0 0 1-40 28"/><path d="M132 18l6 7-8 4"/><path d="M168 132l-6-7 8-4"/></g><path class="s1" d="M180 57l22-12M120 92l-22 12"/><circle cx="206" cy="43" r="5" fill="#ffb35c"/></svg></div><div class="rp-b"><h3>[7] Green innovations in C–H bond functionalisation: exploring homogeneous recyclable catalytic systems</h3><p class="rp-a">Deshmukh, D. S.; <span class="me">Singh, S.</span>; Badgujar, K. C.; Humne, V. T.; Korpe, G. V.; Bhanage, B. M.* <i>Green Chem.</i> <b>2025</b>, <i>27</i>, 5667.</p></div></a></div>
+        <div class="rp-grid"><a class="rp panel reveal" href="https://doi.org/10.1126/sciadv.aeh7873" target="_blank" rel="noopener"><div class="rp-art has-img"><img src="toc/p9.png" alt="Graphical abstract" loading="lazy"></div><div class="rp-b"><h3>[9] Visible-light-mediated stereoselective construction of oxa-spiro bicyclohexanes via strain-release [2π + 2σ] cycloaddition</h3><p class="rp-a"><span class="me">Singh, S.</span>; Kim, C.; Lee, D.; Kim, D.; Hong, S.* <i>Sci. Adv.</i> <b>2026</b>, <i>12</i>, eaeh7873.</p></div></a><a class="rp panel reveal" href="https://doi.org/10.1002/chem.202503316" target="_blank" rel="noopener"><div class="rp-art has-img"><img src="toc/p8.jpg" alt="Graphical abstract" loading="lazy"></div><div class="rp-b"><h3>[8] Catalytic Asymmetric Functionalization of 4-Methylcoumarins: A Vinylogous Nucleophile Perspective</h3><p class="rp-a"><span class="me">Singh, S.</span>; Singh, A.; Singh, R. P.* <i>Chem. Eur. J.</i> <b>2026</b>, <i>32</i>, e03316.</p></div></a><a class="rp panel reveal" href="https://doi.org/10.1039/D5GC00278H" target="_blank" rel="noopener"><div class="rp-art has-img"><img src="toc/p7.jpg" alt="Graphical abstract" loading="lazy"></div><div class="rp-b"><h3>[7] Green innovations in C–H bond functionalisation: exploring homogeneous recyclable catalytic systems</h3><p class="rp-a">Deshmukh, D. S.; <span class="me">Singh, S.</span>; Badgujar, K. C.; Humne, V. T.; Korpe, G. V.; Bhanage, B. M.* <i>Green Chem.</i> <b>2025</b>, <i>27</i>, 5667.</p></div></a></div>
         <div class="center-btn reveal"><a class="btn ghost" href="#publications">View all publications <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
     </div>
@@ -757,6 +768,7 @@ const pats=[
 ];
 const ext='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
 const au=a=>a.map(x=>x.replace(/\*$/,'')===ME?`<span class="me">${x}</span>`:x).join('; ');
+const TOC={1:"toc/p1.jpg",2:"toc/p2.png",3:"toc/p3.jpg",4:"toc/p4.png",5:"toc/p5.png",6:"toc/p6.jpg",7:"toc/p7.jpg",8:"toc/p8.jpg",9:"toc/p9.png"};
 const item=(p,type)=>{
   const no=type==='p'?p.n:(p.n!=null?String(p.n).padStart(2,'0'):'');
   const tag=type==='p'?'<span class="ptype p">Patent</span>':(p.status?'<span class="ptype s">Submitted</span>':'<span class="ptype a">Journal article</span>');
@@ -766,9 +778,12 @@ const item=(p,type)=>{
   let ci='';
   if(p.no) ci=`<div class="ci">${p.j} · No. ${p.no}</div>`;
   else if(!p.status) ci=`<div class="ci"><i>${p.j}</i> <b>${p.y}</b>${p.v?`, <i>${p.v}</i>`:''}, ${p.pg}.</div>`;
+  const tsrc=type==='a'?TOC[p.n]:null;
+  const tc=tsrc?`<button class="toc" type="button" data-full="${tsrc}" aria-label="Enlarge graphical abstract"><img src="${tsrc}" alt="Graphical abstract" loading="lazy"></button>`:'';
   const btn=p.u?`<a class="vp2" href="${p.u}" target="_blank" rel="noopener">${ext}View paper</a>`:'';
-  return `<article class="panel pi" data-type="${type}" data-s="${(p.t+' '+p.a.join(' ')+' '+(p.j||'')+' '+(p.y||'')+' '+(p.status||'')).toLowerCase().replace(/"/g,'')}"><span class="no${type==='p'?' p':''}">${no}</span><div><div class="top">${tag}${jb}${yr}</div>${title}<div class="au">${au(p.a)}</div>${ci}</div>${btn}</article>`;
+  return `<article class="panel pi${tsrc?' has-toc':''}" data-type="${type}" data-s="${(p.t+' '+p.a.join(' ')+' '+(p.j||'')+' '+(p.y||'')+' '+(p.status||'')).toLowerCase().replace(/"/g,'')}"><span class="no${type==='p'?' p':''}">${no}</span>${tc}<div><div class="top">${tag}${jb}${yr}</div>${title}<div class="au">${au(p.a)}</div>${ci}</div>${btn}</article>`;
 };
+(()=>{const lb=document.createElement('div');lb.id='lb';lb.className='lb';lb.hidden=true;lb.innerHTML='<img alt="Graphical abstract, enlarged">';document.body.appendChild(lb);document.addEventListener('click',e=>{const b=e.target.closest('.toc');if(b){e.preventDefault();lb.querySelector('img').src=b.dataset.full;lb.hidden=false;}else if(!lb.hidden&&e.target.closest('#lb'))lb.hidden=true;});document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true;});})();
 document.getElementById('publist').innerHTML=pubs.map(p=>item(p,'a')).join('')+pats.map(p=>item(p,'p')).join('');
 const q=document.getElementById('pubq'), cnt=document.getElementById('pcount');
 let f='all';
