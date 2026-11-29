@@ -238,7 +238,7 @@
   .ms-lbl{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);margin-bottom:14px}
   .ms-quote{font:300 clamp(24px,2.6vw,34px)/1.3 Fraunces,serif;color:var(--ink);max-width:900px}
   .ms-quote em{font-style:italic;background:linear-gradient(90deg,var(--cyan),#c3a6ff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:3px}
-  .ms-body{margin-top:16px;font-size:16.5px;line-height:1.8;color:#d3d7e6;max-width:900px;text-align:justify}
+  .ms-body{margin-top:14px;font-size:16.5px;line-height:1.8;color:#d3d7e6;max-width:900px;text-align:justify}
   @media (max-width:760px){.mission{padding:26px 22px}.ms-body{text-align:left}}
   .flow3-in{display:flex;align-items:flex-start;justify-content:space-between}
   .fs{display:flex;flex-direction:column;align-items:center;gap:16px;flex:none;width:130px}
@@ -569,14 +569,13 @@
   <section id="research" class="band alt">
     <div class="wrap">
       <header class="sh reveal">
-        <div class="crumb">Research focus</div>
         <h2>Our <span>Mission</span></h2><span class="bar"></span>
-        <p>Developing catalytic methods for the sustainable synthesis of complex, drug-relevant molecules.</p>
       </header>
 
       <div class="panel mission reveal">
-        <p class="ms-quote">We set out to invent <em>effortlessly practical</em> chemistry: transformations every researcher reaches for without a second thought.</p>
-        <p class="ms-body">The most valuable reactions in synthesis are those that simply work: easy to set up, reliable on the first attempt, tolerant of complex molecules and ready to scale. Driven by light, electricity and earth-abundant metals, our lab turns bold ideas in catalysis into everyday tools for academia and industry, making the construction of tomorrow’s medicines and materials straightforward.</p>
+        <p class="ms-quote">Our ambition is not simply to discover new chemistry, but to make <em>better chemistry possible</em> for everyone.</p>
+        <p class="ms-body">We believe the true impact of a chemical discovery lies in its ability to change how molecules are made. We aspire to develop innovative catalytic strategies that transform challenging reactions into simple, reliable, and sustainable synthetic methods.</p>
+        <p class="ms-body">Guided by curiosity and driven by the desire to make a meaningful contribution, we aim to explore unconventional reactivity, harness the potential of light and electricity, and develop catalytic systems based on abundant and sustainable elements.</p>
       </div>
 
 <div class="panel flow3 reveal" aria-label="From feedstock chemicals, through catalysis, to new chemical space">
@@ -831,7 +830,7 @@ document.querySelectorAll('.reveal').forEach(x=>ro.observe(x));
     if(!page) page=document.getElementById('top');
     pages.forEach(p=>p.classList.toggle('active',p===page));
     links.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+page.id));
-    document.title=(page.id==='top'?'':(page.querySelector('.crumb')?.textContent.trim()+' | '))+'Singh Catalysis Group | Department of Chemistry, PDEU';
+    document.title=(page.id==='top'?'':((page.querySelector('.crumb')?.textContent.trim()||page.id.charAt(0).toUpperCase()+page.id.slice(1))+' | '))+'Singh Catalysis Group | Department of Chemistry, PDEU';
     if(target&&target!==page) requestAnimationFrame(()=>target.scrollIntoView({behavior:instant?'auto':'smooth'}));
     else window.scrollTo({top:0,behavior:'auto'});
     window.dispatchEvent(new Event('scroll'));
