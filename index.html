@@ -37,16 +37,16 @@
                    linear-gradient(90deg,rgba(5,6,13,.85) 0%,rgba(5,6,13,.35) 55%,rgba(5,6,13,0) 100%)}
   main{position:relative;z-index:2}
   nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:space-between;align-items:center;
-      padding:18px 6vw;font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;
+      padding:18px 6vw;font:500 14px/1 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;
       background:linear-gradient(180deg,rgba(5,6,13,.92),rgba(5,6,13,0))}
-  nav a{color:var(--dim);text-decoration:none;margin-left:26px;transition:color .2s}
+  nav a{color:#aab1c9;text-decoration:none;margin-left:30px;transition:color .2s}
   nav a:hover,nav a[aria-current=true]{color:var(--ink)}
   .mark{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
-  .mark .lg-tile{width:40px;height:40px;flex:none;border-radius:10px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 18px -6px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
-  .mark .logo{width:22px;height:34px;display:block}
+  .mark .lg-tile{width:46px;height:46px;flex:none;border-radius:10px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 18px -6px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+  .mark .logo{width:25px;height:39px;display:block}
   .mark .mtxt{display:flex;flex-direction:column;gap:2px;font-family:Fraunces,Georgia,serif;text-transform:none;letter-spacing:0;line-height:1}
-  .mark .mtxt b{font-weight:500;font-size:19px;color:#e9ecf5}
-  .mark .mtxt i{font-weight:300;font-size:15px;background:linear-gradient(90deg,#3fd0e6,#a78bff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:2px}
+  .mark .mtxt b{font-weight:500;font-size:22px;color:#e9ecf5}
+  .mark .mtxt i{font-weight:300;font-size:17px;background:linear-gradient(90deg,#3fd0e6,#a78bff);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:2px}
   .mark:hover .lg-tile{box-shadow:0 6px 22px -4px rgba(93,227,255,.45),0 0 0 1px rgba(255,255,255,.15)}
   @media (prefers-reduced-motion:reduce){.mark .lg-run{display:none}}
   nav .mark{margin:0}
@@ -542,6 +542,7 @@
   .pager a.nx{margin-left:auto;text-align:right}
   .pager svg{width:18px;height:18px;fill:none;stroke:var(--cyan);stroke-width:2;flex:none}
   @media (max-width:820px){
+    .mark .lg-tile{width:40px;height:40px}.mark .logo{width:22px;height:34px}.mark .mtxt b{font-size:19px}.mark .mtxt i{font-size:15px}
     nav{padding:12px 5vw;background:rgba(5,6,13,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
     .menu-btn{display:flex;flex-direction:column;justify-content:center;gap:5px;width:46px;height:46px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer}
     .menu-btn span{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s}
