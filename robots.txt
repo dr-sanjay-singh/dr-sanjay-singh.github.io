@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dr-sanjay-singh.github.io/sitemap.xml
