@@ -517,13 +517,40 @@
   @media (prefers-reduced-motion:reduce){.spin,.pulse{animation:none}}
 
   @media (max-width:760px){
-    nav{flex-wrap:wrap;row-gap:12px;padding:14px 5vw 10px;background:rgba(5,6,13,.9)}
-    nav .links{width:100%;display:flex;gap:13px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
-    nav .links::-webkit-scrollbar{display:none}
-    nav .links a{margin:0;flex:none;font-size:10.5px}
     .veil{background:linear-gradient(180deg,rgba(5,6,13,.35),rgba(5,6,13,.85))}
     .hud{display:none}
   }
+  .menu-btn{display:none}
+  .pager{display:flex;justify-content:space-between;gap:12px;margin:56px auto 0;max-width:1180px;padding:0 0}
+  .pager a{display:inline-flex;align-items:center;gap:10px;padding:14px 18px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--ink);text-decoration:none;font:500 14.5px/1.2 Inter,sans-serif;transition:border-color .2s,background .2s;min-height:48px}
+  .pager a:hover{border-color:rgba(93,227,255,.5);background:rgba(93,227,255,.06)}
+  .pager a small{display:block;font:500 10.5px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);margin-bottom:5px}
+  .pager a.nx{margin-left:auto;text-align:right}
+  .pager svg{width:18px;height:18px;fill:none;stroke:var(--cyan);stroke-width:2;flex:none}
+  @media (max-width:820px){
+    nav{padding:12px 5vw;background:rgba(5,6,13,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+    .menu-btn{display:flex;flex-direction:column;justify-content:center;gap:5px;width:46px;height:46px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer}
+    .menu-btn span{display:block;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .2s}
+    nav.open .menu-btn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    nav.open .menu-btn span:nth-child(2){opacity:0}
+    nav.open .menu-btn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+    nav .links{position:fixed;top:70px;left:0;right:0;display:flex;flex-direction:column;padding:6px 5vw 20px;background:#070914;border-bottom:1px solid var(--line);box-shadow:0 30px 60px rgba(0,0,0,.6);transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+    nav.open .links{opacity:1;transform:none;visibility:visible}
+    nav .links a{margin:0;padding:15px 4px;border-bottom:1px solid rgba(255,255,255,.06);font:500 17px/1.2 Inter,sans-serif;letter-spacing:0;text-transform:none;color:#c9cfe4}
+    nav .links a:last-child{border-bottom:0}
+    nav .links a[aria-current=true]{color:var(--cyan)}
+    .rtabs{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;overflow:visible;margin:26px 0 22px;padding:0;background:none;backdrop-filter:none}
+    .rtabs a{justify-content:center;text-align:center;padding:10px 8px;font-size:11px;line-height:1.3;white-space:normal;border-radius:14px}
+    .pi-body p{text-align:left}
+    .cp-grid.cp4{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:none}
+    .cp figcaption{padding:10px 10px 12px}
+    .cp figcaption b{font-size:13.5px}
+    .cp figcaption span{display:none}
+    .pager{margin-top:44px}
+    .pager a{flex:1 1 0;padding:12px 14px;font-size:14px}
+    .pager a.nx{justify-content:flex-end}
+  }
+  @media (max-width:380px){.pager a{font-size:13px}}
   @media (prefers-reduced-motion:reduce){ .reveal{opacity:1;transform:none;transition:none} html{scroll-behavior:auto} }
 </style>
 <script type="importmap">
@@ -539,7 +566,8 @@
 
 <nav aria-label="Main">
   <a class="mark" href="#top" aria-label="Singh Catalysis Group, home"><span class="lg-tile"><svg class="logo" viewBox="50 26 100 152" aria-hidden="true"><path d="M118 38.8L136 70L118 101.2M82 101.2L64 132.4L82 163.6" fill="none" stroke="#cdd3e4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path id="sp1" d="M118 38.8H82L64 70L82 101.2H118L136 132.4L118 163.6H82" fill="none" stroke="#1b2a5c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><circle cx="118" cy="38.8" r="11" fill="#f5a623"/><circle cx="82" cy="163.6" r="11" fill="#1f9bb0"/><circle class="lg-run" r="6.5" fill="#ffd27a"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#sp1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.85;1" dur="3.4s" repeatCount="indefinite"/></circle></svg></span><span class="mtxt"><b>Singh</b><i>Catalysis Group</i></span></a>
-  <div class="links">
+  <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+  <div class="links" id="navlinks">
     <a href="#top">Home</a><a href="#pi">PI</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#contact">Contact</a>
   </div>
 </nav>
@@ -1215,6 +1243,28 @@ addEventListener('resize', () => {
   camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix();
   renderer.setSize(innerWidth, innerHeight); composer.setSize(innerWidth, innerHeight);
 });
+</script>
+
+<script>
+{
+  const nav=document.querySelector('nav[aria-label="Main"]'), btn=nav.querySelector('.menu-btn');
+  const setOpen=o=>{nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);btn.setAttribute('aria-label',o?'Close menu':'Open menu');};
+  btn.addEventListener('click',()=>setOpen(!nav.classList.contains('open')));
+  nav.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>setOpen(false)));
+  addEventListener('hashchange',()=>setOpen(false));
+  addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
+  document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target))setOpen(false);});
+  const order=[['top','Home'],['pi','PI'],['research','Research'],['publications','Publications'],['team','Team'],['contact','Contact']];
+  const arL='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>', arR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  order.forEach(([id],i)=>{
+    const sec=document.getElementById(id); if(!sec) return;
+    const host=sec.querySelector(':scope > .wrap')||sec;
+    const pv=order[i-1], nx=order[i+1];
+    const d=document.createElement('div'); d.className='pager';
+    d.innerHTML=(pv?`<a class="pv" href="#${pv[0]}">${arL}<span><small>Previous</small>${pv[1]}</span></a>`:'')+(nx?`<a class="nx" href="#${nx[0]}"><span><small>Next</small>${nx[1]}</span>${arR}</a>`:'');
+    if(id==='top'){ const last=document.querySelector('#h-campus .wrap')||sec; last.appendChild(d);} else host.appendChild(d);
+  });
+}
 </script>
 </body>
 </html>
