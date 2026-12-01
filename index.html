@@ -566,6 +566,21 @@
     .pager a.nx{justify-content:flex-end}
   }
   @media (max-width:380px){.pager a{font-size:13px}}
+  .gal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .gal-fig{margin:0;border-radius:16px;overflow:hidden;background:rgba(255,255,255,.03);border:1px solid var(--line)}
+  .gal-item{display:block;width:100%;padding:0;border:0;background:#0b0d1c;cursor:zoom-in;aspect-ratio:4/3;overflow:hidden}
+  .gal-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+  .gal-item:hover img{transform:scale(1.05)}
+  .gal-fig figcaption{padding:12px 16px 14px}
+  .gal-fig figcaption b{display:block;font:600 15px/1.35 Inter,sans-serif;color:#fff}
+  .gal-fig figcaption span{display:block;font:500 11.5px/1.4 "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);margin-top:4px}
+  .gal-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:28px 22px;border-radius:16px;border:1.5px dashed rgba(93,227,255,.35);background:rgba(93,227,255,.03);min-height:220px}
+  .gal-soon svg{width:40px;height:40px;fill:none;stroke:var(--cyan);stroke-width:1.6}
+  .gal-soon b{font:600 16px/1.3 Inter,sans-serif;color:#fff}
+  .gal-soon span{font-size:14px;line-height:1.55;color:#aab3cf;max-width:280px}
+  .lb img[src*="img/"]{padding:0;background:none}
+  @media (max-width:960px){.gal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){.gal-grid{grid-template-columns:minmax(0,1fr)}}
   @media (prefers-reduced-motion:reduce){ .reveal{opacity:1;transform:none;transition:none} html{scroll-behavior:auto} }
 </style>
 <script type="importmap">
@@ -583,7 +598,7 @@
   <a class="mark" href="#top" aria-label="Singh Catalysis Group, home"><span class="lg-tile"><svg class="logo" viewBox="50 26 100 152" aria-hidden="true"><path d="M118 38.8L136 70L118 101.2M82 101.2L64 132.4L82 163.6" fill="none" stroke="#cdd3e4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path id="sp1" d="M118 38.8H82L64 70L82 101.2H118L136 132.4L118 163.6H82" fill="none" stroke="#1b2a5c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path id="s81" d="M118 38.8H82L64 70L82 101.2H118L136 132.4L118 163.6H82L64 132.4L82 101.2H118L136 70Z" fill="none"/><circle cx="118" cy="38.8" r="11" fill="#f5a623"/><circle cx="82" cy="163.6" r="11" fill="#1f9bb0"/><circle class="lg-run" r="6.5" fill="#ffd27a"><animateMotion dur="8.5s" repeatCount="indefinite"><mpath href="#s81"/></animateMotion></circle></svg></span><span class="mtxt"><b>Singh</b><i>Catalysis Group</i></span></a>
   <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
   <div class="links" id="navlinks">
-    <a href="#top">Home</a><a href="#pi">PI</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#contact">Contact</a>
+    <a href="#top">Home</a><a href="#pi">PI</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -808,6 +823,13 @@
     </div>
   </section>
 
+  <section id="gallery" class="band">
+    <div class="wrap">
+      <header class="sh reveal"><div class="crumb">Gallery</div><h2>Photo <span>Gallery</span></h2><span class="bar"></span><p>Life at the Singh Catalysis Group and around the PDEU campus.</p></header>
+      <div class="gal-grid"><figure class="gal-fig"><button class="gal-item" type="button" data-full="img/campus1.jpg?v=2" aria-label="Enlarge photo: PDEU campus at night"><img src="img/campus1.jpg?v=2" alt="PDEU campus at night" loading="lazy"></button><figcaption><b>PDEU campus at night</b><span>Campus</span></figcaption></figure><figure class="gal-fig"><button class="gal-item" type="button" data-full="img/sot.jpg?v=2" aria-label="Enlarge photo: School of Technology"><img src="img/sot.jpg?v=2" alt="School of Technology" loading="lazy"></button><figcaption><b>School of Technology</b><span>Campus</span></figcaption></figure><figure class="gal-fig"><button class="gal-item" type="button" data-full="img/campus2.jpg?v=2" aria-label="Enlarge photo: Academic block and plaza"><img src="img/campus2.jpg?v=2" alt="Academic block and plaza" loading="lazy"></button><figcaption><b>Academic block and plaza</b><span>Campus</span></figcaption></figure><figure class="gal-fig"><button class="gal-item" type="button" data-full="img/campus4.jpg?v=2" aria-label="Enlarge photo: Research centre"><img src="img/campus4.jpg?v=2" alt="Research centre" loading="lazy"></button><figcaption><b>Research centre</b><span>Campus</span></figcaption></figure><div class="gal-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 8"/></svg><b>More photos coming soon</b><span>Moments from the lab, conferences, group events and celebrations will be shared here.</span></div></div>
+    </div>
+  </section>
+
   <section id="contact" class="band">
     <div class="wrap">
       <header class="sh reveal">
@@ -831,7 +853,7 @@
 <footer class="ft">
   <div class="wrap">
     <a class="mark" href="#top" aria-label="Singh Catalysis Group, home"><span class="lg-tile"><svg class="logo" viewBox="50 26 100 152" aria-hidden="true"><path d="M118 38.8L136 70L118 101.2M82 101.2L64 132.4L82 163.6" fill="none" stroke="#cdd3e4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path id="sp2" d="M118 38.8H82L64 70L82 101.2H118L136 132.4L118 163.6H82" fill="none" stroke="#1b2a5c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path id="s82" d="M118 38.8H82L64 70L82 101.2H118L136 132.4L118 163.6H82L64 132.4L82 101.2H118L136 70Z" fill="none"/><circle cx="118" cy="38.8" r="11" fill="#f5a623"/><circle cx="82" cy="163.6" r="11" fill="#1f9bb0"/><circle class="lg-run" r="6.5" fill="#ffd27a"><animateMotion dur="8.5s" repeatCount="indefinite"><mpath href="#s82"/></animateMotion></circle></svg></span><span class="mtxt"><b>Singh</b><i>Catalysis Group</i></span></a>
-    <div class="fl" role="navigation" aria-label="Footer"><a href="#top">Home</a><a href="#pi">PI</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#contact">Contact</a></div>
+    <div class="fl" role="navigation" aria-label="Footer"><a href="#top">Home</a><a href="#pi">PI</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#team">Team</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
     <small>© <span id="yr"></span> Dr. Sanjay Singh · Department of Chemistry, PDEU</small>
   </div>
 </footer>
@@ -872,7 +894,7 @@ const item=(p,type)=>{
   const btn=p.u?`<a class="vp2" href="${p.u}" target="_blank" rel="noopener">${ext}View paper</a>`:'';
   return `<article class="panel pi${tsrc?' has-toc':''}" data-type="${type}" data-s="${(p.t+' '+p.a.join(' ')+' '+(p.j||'')+' '+(p.y||'')+' '+(p.status||'')).toLowerCase().replace(/"/g,'')}"><span class="no${type==='p'?' p':''}">${no}</span>${tc}<div><div class="top">${tag}${jb}${yr}</div>${title}<div class="au">${au(p.a)}</div>${ci}</div>${btn}</article>`;
 };
-(()=>{const lb=document.createElement('div');lb.id='lb';lb.className='lb';lb.hidden=true;lb.innerHTML='<img alt="Graphical abstract, enlarged">';document.body.appendChild(lb);document.addEventListener('click',e=>{const b=e.target.closest('.toc');if(b){e.preventDefault();lb.querySelector('img').src=b.dataset.full;lb.hidden=false;}else if(!lb.hidden&&e.target.closest('#lb'))lb.hidden=true;});document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true;});})();
+(()=>{const lb=document.createElement('div');lb.id='lb';lb.className='lb';lb.hidden=true;lb.innerHTML='<img alt="Graphical abstract, enlarged">';document.body.appendChild(lb);document.addEventListener('click',e=>{const b=e.target.closest('.toc,.gal-item');if(b){e.preventDefault();const li=lb.querySelector('img');li.src=b.dataset.full;li.alt=(b.querySelector('img')?.alt||'Image')+', enlarged';lb.hidden=false;}else if(!lb.hidden&&e.target.closest('#lb'))lb.hidden=true;});document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.hidden=true;});})();
 document.getElementById('publist').innerHTML=pubs.map(p=>item(p,'a')).join('')+pats.map(p=>item(p,'p')).join('');
 const q=document.getElementById('pubq'), cnt=document.getElementById('pcount');
 let f='all';
@@ -1274,7 +1296,7 @@ addEventListener('resize', () => {
   addEventListener('hashchange',()=>setOpen(false));
   addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false);});
   document.addEventListener('click',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target))setOpen(false);});
-  const order=[['top','Home'],['pi','PI'],['research','Research'],['publications','Publications'],['team','Team'],['contact','Contact']];
+  const order=[['top','Home'],['pi','PI'],['research','Research'],['publications','Publications'],['team','Team'],['gallery','Gallery'],['contact','Contact']];
   const arL='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>', arR='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   order.forEach(([id],i)=>{
     const sec=document.getElementById(id); if(!sec) return;
